@@ -104,7 +104,7 @@ jobs:
         if: |
           github.event_name == 'pull_request' &&
           (github.event.action == 'opened' || github.event.action == 'ready_for_review' || github.event.action == 'reopened')
-        uses: kentaro-m/auto-assign-action@fff4f6d82f5bbbffbd8e8bbdf0ce647976915e30 # v2.0.3
+        uses: kentaro-m/auto-assign-action@eef500d62116b923aa923a578719182044a71bd2 # v2.0.4
         with:
           repo-token: ${{ secrets.PERSONAL_ACCESS_TOKEN || github.token }}
 
